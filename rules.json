@@ -1,0 +1,7 @@
+{
+"CD01":["Extract integrity","Import policy · Each file must contain unique nonblank IDs, the trading date, all 11 categories and nonnegative USD amounts in whole cents."],
+"CD02":["Daily source tie-out","Completeness control · Each daily category must equal its supplied control total before calculating earnings."],
+"CD03":["Contribution and EBITDA","Management reporting policy · Sales less refunds and variable costs including ads gives contribution. Deduct overhead for estimated EBITDA. Ledger sales less all deductions gives ledger EBITDA. All three must equal manual benchmarks."],
+"CD04":["Earnings bridge","Reconciliation control · Ledger EBITDA less estimate less signed category movements must equal zero. Cost increases reduce earnings."],
+"CD05":["Controller review","Demo policy · Hold if any absolute category movement reaches $250 before offsets. Otherwise send for review. No automatic release."]
+}

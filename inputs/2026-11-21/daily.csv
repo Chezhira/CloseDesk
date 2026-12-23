@@ -1,0 +1,12 @@
+id,date,category,usd
+daily0,2026-11-21,Delivered sales ,$20000
+daily1,2026-11-21,Refunds ,$1000
+daily2,2026-11-21,Landed costs ,$8000
+daily3,2026-11-21,Delivery ,$1500
+daily4,2026-11-21,Payment fees ,$600
+daily5,2026-11-21,Warranty ,$400
+daily6,2026-11-21,Advertising ,$2500
+daily7,2026-11-21,Payroll ,$1400
+daily8,2026-11-21,Rent ,$300
+daily9,2026-11-21,Software ,$100
+daily10,2026-11-21,Other overhead ,$200

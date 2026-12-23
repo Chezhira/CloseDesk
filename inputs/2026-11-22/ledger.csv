@@ -1,0 +1,12 @@
+id,date,category,usd
+ledger0,2026-11-22,Delivered sales ,$25000
+ledger1,2026-11-22,Refunds ,$1200
+ledger2,2026-11-22,Landed costs ,$9500
+ledger3,2026-11-22,Delivery ,$2400
+ledger4,2026-11-22,Payment fees ,$750
+ledger5,2026-11-22,Warranty ,$500
+ledger6,2026-11-22,Advertising ,$3050
+ledger7,2026-11-22,Payroll ,$1400
+ledger8,2026-11-22,Rent ,$300
+ledger9,2026-11-22,Software ,$100
+ledger10,2026-11-22,Other overhead ,$200
